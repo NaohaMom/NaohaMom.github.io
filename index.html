@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>나오하맘 | GitHub Portfolio</title>
+    <meta
+      name="description"
+      content="GitHub 활동과 프로젝트를 연결한 나오하맘의 자기소개 사이트"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="나오하맘 홈">
+        <span class="brand-mark">N</span>
+        <span>NaohaMom</span>
+      </a>
+      <nav class="nav-links" aria-label="주요 섹션">
+        <a href="#about">소개</a>
+        <a href="#projects">프로젝트</a>
+        <a href="#contact">연결</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-visual" aria-label="GitHub 프로필 요약">
+          <div class="avatar-frame">
+            <img
+              id="avatar"
+              src="https://avatars.githubusercontent.com/u/37527194?v=4"
+              alt="나오하맘 GitHub 프로필 이미지"
+            />
+          </div>
+          <div class="profile-tag">
+            <span class="pulse" aria-hidden="true"></span>
+            <span id="profile-status">GitHub 공개 프로필 연결됨</span>
+          </div>
+          <dl class="stat-grid" aria-label="GitHub 통계">
+            <div>
+              <dt>Repos</dt>
+              <dd id="repo-count">2</dd>
+            </div>
+            <div>
+              <dt>Followers</dt>
+              <dd id="followers-count">4</dd>
+            </div>
+            <div>
+              <dt>Since</dt>
+              <dd id="joined-year">2018</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">GitHub-connected portfolio</p>
+          <h1 id="hero-title">나오하맘</h1>
+          <p class="lead">
+            AI와 대화하며 아이디어를 빠르게 코드로 옮기고, 실제로 열어볼 수 있는
+            결과물까지 밀어붙이는 개발자.
+          </p>
+          <p class="hero-note">
+            GitHub 공개 활동, 빠른 구현 성향, AI와 함께 요구를 구체화하는 방식이
+            자기소개의 중심에 있습니다.
+          </p>
+          <div class="hero-actions">
+            <a id="github-link" class="button primary" href="https://github.com/NaohaMom">
+              GitHub 방문
+            </a>
+            <a class="button secondary" href="#projects">프로젝트 보기</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">Profile</p>
+          <h2 id="about-title">작게 시작해 실제 결과물로 확인하는 사람</h2>
+        </div>
+        <div class="about-layout">
+          <p>
+            나오하맘은 아이디어를 말로만 남기지 않고, 바로 실행 가능한 형태로
+            바꾸는 데 관심이 있습니다. 필요한 맥락을 빠르게 모으고, GitHub에
+            남는 작업물로 정리하며, 웹에서 직접 확인할 수 있는 결과를 선호합니다.
+          </p>
+          <div class="focus-list" aria-label="작업 성향">
+            <div>
+              <span>01</span>
+              <strong>빠른 프로토타이핑</strong>
+              <p>빈 폴더에서도 먼저 작동하는 화면을 만들고, 거기서 방향을 잡습니다.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <strong>AI 협업</strong>
+              <p>대화로 흐릿한 요구를 정리하고, 구현과 검증까지 이어갑니다.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <strong>공개된 흔적</strong>
+              <p>GitHub 프로필과 레포지토리를 통해 작업의 맥락을 보여줍니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section" aria-labelledby="projects-title">
+        <div class="section-heading projects-heading">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2 id="projects-title">GitHub 공개 저장소</h2>
+          </div>
+          <a id="all-repos-link" class="text-link" href="https://github.com/NaohaMom?tab=repositories">
+            전체 보기
+          </a>
+        </div>
+        <div id="repo-grid" class="repo-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section rhythm-section" aria-labelledby="rhythm-title">
+        <div class="section-heading">
+          <p class="eyebrow">Working style</p>
+          <h2 id="rhythm-title">대화에서 구현까지 이어지는 리듬</h2>
+        </div>
+        <div class="rhythm-track">
+          <article>
+            <span>Ask</span>
+            <h3>원하는 결과를 먼저 정합니다</h3>
+            <p>무엇을 만들지, 누구에게 보여줄지, 어떤 데이터와 연결할지 빠르게 좁힙니다.</p>
+          </article>
+          <article>
+            <span>Build</span>
+            <h3>작동하는 화면으로 옮깁니다</h3>
+            <p>가볍게 시작해 바로 열어볼 수 있는 결과물로 만듭니다.</p>
+          </article>
+          <article>
+            <span>Connect</span>
+            <h3>실제 계정과 연결합니다</h3>
+            <p>GitHub 공개 API를 통해 프로필과 프로젝트가 계속 최신 상태에 가깝게 유지됩니다.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div>
+        <strong id="footer-name">나오하맘</strong>
+        <p>GitHub에서 더 많은 작업 흔적을 볼 수 있습니다.</p>
+      </div>
+      <a id="footer-github-link" class="button secondary" href="https://github.com/NaohaMom">
+        GitHub로 이동
+      </a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
