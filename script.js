@@ -35,7 +35,6 @@ const fallbackRepos = [
 ];
 
 const elements = {
-  avatar: document.querySelector("#avatar"),
   repoCount: document.querySelector("#repo-count"),
   followersCount: document.querySelector("#followers-count"),
   joinedYear: document.querySelector("#joined-year"),
@@ -82,9 +81,7 @@ function hydrateProfile(profile) {
   const profileUrl = profile.html_url || fallbackProfile.html_url;
   const repoUrl = `${profileUrl}?tab=repositories`;
 
-  document.title = `${displayName} | GitHub Portfolio`;
-  elements.avatar.src = profile.avatar_url || fallbackProfile.avatar_url;
-  elements.avatar.alt = `${displayName} GitHub 프로필 이미지`;
+  document.title = `${displayName} | Modern Developer Portfolio`;
   elements.repoCount.textContent = profile.public_repos ?? fallbackProfile.public_repos;
   elements.followersCount.textContent = profile.followers ?? fallbackProfile.followers;
   elements.joinedYear.textContent = yearFromDate(profile.created_at);
@@ -173,11 +170,11 @@ async function initialize() {
 
     hydrateProfile(profile);
     renderRepos(repos.length ? repos : fallbackRepos);
-    elements.profileStatus.textContent = "GitHub 공개 프로필 연결됨";
+    elements.profileStatus.textContent = "GitHub public profile synced";
   } catch (error) {
     hydrateProfile(fallbackProfile);
     renderRepos(fallbackRepos);
-    elements.profileStatus.textContent = "GitHub 기본 정보 표시 중";
+    elements.profileStatus.textContent = "GitHub cached profile shown";
     console.warn(error);
   }
 }
